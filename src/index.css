@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom base styles for the cloth shop can go here */
+body {
+  @apply antialiased text-gray-900 bg-white dark:bg-[#121212] dark:text-gray-100 transition-colors duration-300;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.custom-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.custom-scrollbar::-webkit-scrollbar {
+  display: none;
+}
